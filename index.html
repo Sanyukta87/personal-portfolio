@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanyukta | Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCROLL PROGRESS -->
+<div id="scroll-progress"></div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Sanyukta</div>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Project</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <h1 id="typing-text"></h1>
+  <p class="scroll-hint">Scroll ↓</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" data-aos="fade-up">
+  <div class="about-container">
+
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        I’m Sanyukta, a Computer Engineering student passionate about building
+        meaningful, user-focused web applications.
+      </p>
+      <p>
+        Currently developing <strong>WellNest</strong>, a full-stack mental
+        wellness platform focused on supporting students through technology.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <div class="image-frame">
+        <img src="./assets/images/sanyukta.jpg" alt="Sanyukta Dhume">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 data-aos="fade-up">Skills</h2>
+
+  <div class="skills-grid">
+    <div class="skill-card" data-aos="fade-up"><i class="fa-solid fa-code"></i><span>C++</span></div>
+    <div class="skill-card" data-aos="fade-up"><i class="fa-brands fa-python"></i><span>Python</span></div>
+    <div class="skill-card" data-aos="fade-up"><i class="fa-solid fa-diagram-project"></i><span>DSA</span></div>
+    <div class="skill-card" data-aos="fade-up"><i class="fa-solid fa-database"></i><span>DBMS</span></div>
+    <div class="skill-card" data-aos="fade-up"><i class="fa-brands fa-react"></i><span>React</span></div>
+    <div class="skill-card" data-aos="fade-up"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+    <div class="skill-card" data-aos="fade-up"><i class="fa-solid fa-leaf"></i><span>MongoDB</span></div>
+    <div class="skill-card" data-aos="fade-up"><i class="fa-solid fa-wind"></i><span>Tailwind CSS</span></div>
+  </div>
+</section>
+
+<!-- PROJECT -->
+<section id="projects">
+  <h2 data-aos="fade-up">Featured Project</h2>
+
+  <div class="project-card premium" data-aos="zoom-in">
+    <div class="project-header">
+      <h3>WellNest 🌱</h3>
+      <span class="project-tag">Full-Stack Web App</span>
+    </div>
+
+    <p class="project-desc">
+      A student-focused mental wellness platform with mood tracking,
+      journaling, gamification, and emergency SOS features.
+    </p>
+
+    <div class="tech-stack">
+      <span>React</span>
+      <span>Tailwind</span>
+      <span>Node</span>
+      <span>Express</span>
+      <span>MongoDB</span>
+      <span>JWT</span>
+    </div>
+
+    <div class="project-links">
+      <a href="https://well-nest-frontend-rose.vercel.app" target="_blank" class="btn primary">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+      </a>
+      <a href="https://github.com/Sanyukta87/WellNest-Frontend" target="_blank" class="btn outline">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" data-aos="fade-up">
+  <h2>Achievements</h2>
+  <ul class="achievements-list">
+    <li>🏆 SIH Internal Hackathon Participant</li>
+    <li>📜 Python Certification – GeeksforGeeks</li>
+    <li>📜 C++ Certification</li>
+  </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" data-aos="fade-up">
+  <h2>Contact</h2>
+
+  <div class="contact-container">
+    <a href="mailto:sanyuktadhume@gmail.com" class="contact-item">
+      <i class="fa-solid fa-envelope"></i> sanyuktadhume@gmail.com
+    </a>
+
+    <a href="https://www.linkedin.com/in/sanyukta-dhume-797186330" target="_blank" class="contact-item">
+      <i class="fa-brands fa-linkedin"></i> LinkedIn
+    </a>
+
+    <a href="./assets/resume/Sanyukta Resume.pdf" target="_blank" class="contact-item">
+      <i class="fa-solid fa-eye"></i> View Resume
+    </a>
+
+    <a href="./assets/resume/Sanyukta Resume.pdf" download class="contact-item resume-btn">
+      <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  © 2025 Sanyukta Dhume | Built with ❤️
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
